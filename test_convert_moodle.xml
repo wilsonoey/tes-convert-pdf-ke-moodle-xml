@@ -47,6 +47,18 @@
         <text></text>
       </feedback>
     </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>apa 1 </p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>apa 2 </p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
   </question>
 
 <!-- question: 2  -->
@@ -92,6 +104,18 @@
     </answer>
     <answer fraction="0" format="html">
       <text><![CDATA[<p>kapan 19 </p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kapan 1 </p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kapan 2 </p>]]></text>
       <feedback format="html">
         <text></text>
       </feedback>
@@ -147,6 +171,12 @@
     </answer>
     <answer fraction="0" format="html">
       <text><![CDATA[<p>Tidak ada </p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2 </p>]]></text>
       <feedback format="html">
         <text></text>
       </feedback>
