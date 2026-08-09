@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$module$/top/Default for Test1</text>
+    </category>
+    <info format="moodle_auto_format">
+      <text>The default category for questions shared in context 'Test1'.</text>
+    </info>
+    <idnumber/>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Test soal 1</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Apa <sup>1</sup>apa apa<sup>2</sup> <span style="color: #ee0000;"><strong>3apa</strong></span> apa<sup>4</sup> apa5 <em>apa6</em> apa7, apa8 apa9 <strong>apa10</strong> apa11 apa 12 apa13 </p>
+<p><em>apa</em><sup><em>14</em></sup> apa 15, apa 16 apa17 apa18 </p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text/></generalfeedback>
+    <defaultgrade>0.2000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber/>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text><![CDATA[<p>Your answer is partially correct.</p>]]></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="-5" format="html">
+      <text><![CDATA[<p>Apa </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+    <answer fraction="-5" format="html">
+      <text><![CDATA[<p>apa19 </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>apa 19 </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Test soal 2</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>mengapa 1mengapa mengapa2 <sup>3</sup>mengapa mengapa4 mengapa5 mengapa6 </p>
+<p>mengapa7, <span style="color: #ee0000;"><strong>mengapa8</strong></span> mengapa9 mengapa10 mengapa11 mengapa <em>12</em> mengapa13 </p>
+<p>mengapa14 mengapa 15, mengapa 16 <em>mengapa17</em> mengapa18 meng<sup>apa19</sup> </p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text/></generalfeedback>
+    <defaultgrade>0.2000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber/>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text><![CDATA[<p>Your answer is partially correct.</p>]]></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="-5" format="html">
+      <text><![CDATA[<p>siapa </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+    <answer fraction="-5" format="html">
+      <text><![CDATA[<p><em>mengapa</em></p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Test soal 20</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text/></generalfeedback>
+    <defaultgrade>0.2000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber/>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text><![CDATA[<p>Your answer is partially correct.</p>]]></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="-5" format="html">
+      <text><![CDATA[<p>kapan 19 </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>Test soal 3</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>dimana 1dimana <span style="color: #ee0000;">dimana2</span> 3dimana dimana4 dimana5 dimana6 dimana7, dimana8 </p>
+<p>dimana9 dimana10 dimana<sup>11</sup> dimana 12 <em>dimana13</em> dimana14 dimana 15, dimana 16 </p>
+<p>dimana17 dimana<sup>18</sup> dimana19 dimana 20, <span style="color: #ee0000;"><strong>dimana21</strong></span> dimana 22 dimana23 dimana24 </p>]]></text>
+    </questiontext>
+    <generalfeedback format="html"><text/></generalfeedback>
+    <defaultgrade>0.2000000</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber/>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text><![CDATA[<p>Your answer is partially correct.</p>]]></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>dimana 25 </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+    <answer fraction="-5" format="html">
+      <text><![CDATA[<p>kapan20 </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+    <answer fraction="-5" format="html">
+      <text><![CDATA[<p>apa 19 </p>
+<p> </p>]]></text>
+      <feedback format="html"><text/></feedback>
+    </answer>
+  </question>
+</quiz>
