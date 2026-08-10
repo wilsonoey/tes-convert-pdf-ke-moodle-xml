@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 121  -->
+  <question type="multichoice">
+    <name>
+      <text>Soal 3</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><sup>1</sup>Polda Sumatera Selatan melalui Polres Ogan Komering Ilir (OKI) memperkuat langkah pencegahan kebakaran hutan dan lahan (Karhutla). <sup>2</sup>Salah satunya dengan menggandeng pemerintah desa, unsur Forkopimcam, dan masyarakat.</p>
+<p><sup>3</sup>Upaya tersebut dilaksanakan melalui silaturahmi dan sosialisasi mitigasi Karhutla yang dirangkai dengan penyaluran bantuan sosial di desa mukti sari, Kecamatan Lempuing Jaya, Kabupaten OKI, Sabtu (8/8/2026).</p>
+<p><sup>4</sup>Kegiatan tersebut menjadi bagian dari upaya preventif kepolisian untuk meningkatkan kesadaran masyarakat menghadapi potensi Karhutla, terutama dengan memperkuat peran pemerintah desa sebagai unsur yang bersentuhan langsung dengan masyarakat.</p>
+<p><sup>5</sup>Dalam kegiatan tersebut, jajaran Polres OKI berdialog bersama para kepala desa se-Kecamatan Lempuing Jaya yang didampingi unsur Forkopimcam. <sup>6</sup>Kepolisian menyampaikan edukasi mengenai bahaya dan dampak Karhutla, sekaligus mengajak pemerintah desa memperkuat pengawasan lingkungan serta menyampaikan pesan pencegahan secara berkelanjutan kepada masyarakat.</p>
+<p>Sumber: <span style="color: #0563c1;">https://news.detik.com/nyago-bumi-sriwijaya/d-8610853/cegah-karhutla-</span><span style="color: #0563c1;">polda-sumsel-gandeng-pemerintah-desa-masyarakat</span></p>
+<p>Manakah kalimat yang perlu diperbaiki?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your answer is correct.</p>]]></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is partially correct.</p>]]></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is incorrect.</p>]]></text>
+    </incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>3</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>5</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tidak ada</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+</quiz>
