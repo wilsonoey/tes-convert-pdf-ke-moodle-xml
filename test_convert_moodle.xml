@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<!-- question: 1  -->
+  <question type="multichoice">
+    <name>
+      <text>Soal 1</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Apa <sup>1</sup>apa apa<sup>2</sup> <strong><span style="color: #ee0000;">3apa</span></strong> apa<sub>4</sub> apa5 <em>apa6</em> apa7, apa8 apa9 <strong>apa10</strong> apa11 apa 12 apa13 <em>apa</em><sub><em>14</em></sub><u> apa 15,</u> apa 16 ap<u>a17 </u>apa18</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your answer is correct.</p>]]></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is partially correct.</p>]]></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is incorrect.</p>]]></text>
+    </incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Apa</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>apa19</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>apa 19</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>5</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>3</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 2  -->
+  <question type="multichoice">
+    <name>
+      <text>Soal 2</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>mengapa 1mengapa mengapa2 <sup>3</sup>mengapa mengap<u>a4 </u>mengapa5 mengapa6 mengapa7, <strong><span style="color: #ee0000;">mengapa8</span></strong> mengapa9 mengapa10 mengapa11 mengapa <em>12</em> mengapa13 mengapa14<u> mengapa </u>15, mengapa 16 <em>mengapa17</em> mengapa18 meng<sup>apa19</sup></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your answer is correct.</p>]]></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is partially correct.</p>]]></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is incorrect.</p>]]></text>
+    </incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>siapa</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p><em>mengapa</em>20</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>kapan 19</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+<!-- question: 3  -->
+  <question type="multichoice">
+    <name>
+      <text>Soal 3</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p><sup>1</sup>Polda Sumatera Selatan melalui Polres Ogan Komering Ilir (OKI) memperkuat langkah pencegahan kebakaran hutan dan lahan (Karhutla). <sup>2</sup>Salah satunya dengan menggandeng pemerintah desa, unsur Forkopimcam, dan masyarakat. <sup>3</sup>Upaya tersebut dilaksanakan melalui silaturahmi dan sosialisasi mitigasi Karhutla yang dirangkai dengan penyaluran bantuan sosial di desa mukti sari, Kecamatan Lempuing Jaya, Kabupaten OKI, Sabtu (8/8/2026). <sup>4</sup>Kegiatan tersebut menjadi bagian dari upaya preventif kepolisian untuk meningkatkan kesadaran masyarakat menghadapi potensi Karhutla, terutama dengan memperkuat peran pemerintah desa sebagai unsur yang bersentuhan langsung dengan masyarakat. <sup>5</sup>Dalam kegiatan tersebut, jajaran Polres OKI berdialog bersama para kepala desa se-Kecamatan Lempuing Jaya yang didampingi unsur Forkopimcam. <sup>6</sup>Kepolisian menyampaikan edukasi mengenai bahaya dan dampak Karhutla, sekaligus mengajak pemerintah desa memperkuat pengawasan lingkungan serta menyampaikan pesan pencegahan secara berkelanjutan kepada masyarakat. Sumber:<u> </u><span style="color: #0563c1;"><u>https://news.detik.com/nyago-bumi-sriwijaya/d-8610853/cegah-karhutla-</u></span><span style="color: #0563c1;"><u>polda-sumsel-gandeng-pemerintah-desa-masyarakat</u></span><u> </u></p>
+<p>Manakah kalimat yang perlu diperbaiki?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <idnumber></idnumber>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html">
+      <text><![CDATA[<p>Your answer is correct.</p>]]></text>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is partially correct.</p>]]></text>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text><![CDATA[<p>Your answer is incorrect.</p>]]></text>
+    </incorrectfeedback>
+    <shownumcorrect/>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>1</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>3</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>5</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tidak ada</p>]]></text>
+      <feedback format="html">
+        <text></text>
+      </feedback>
+    </answer>
+  </question>
+
+</quiz>
